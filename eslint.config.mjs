@@ -12,8 +12,6 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
-    // Standalone funeral-site app — has its own tooling/build.
-    "kuanghing-site/**",
   ]),
 ]);
 
